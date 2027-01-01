@@ -460,3 +460,6 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   })
 })
+
+// Keep the footer year current
+document.querySelectorAll("[data-year]").forEach(function (e) { e.textContent = new Date().getFullYear(); });
